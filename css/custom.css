@@ -1,0 +1,78 @@
+body {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  min-height: 100vh;
+  padding: 20px;
+}
+
+.container {
+  background: white;
+  border-radius: 15px;
+  padding: 30px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+  color: #333;
+  font-weight: 300;
+  border-bottom: 2px solid #667eea;
+  display: inline-block;
+  padding-bottom: 10px;
+}
+
+.table {
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.table thead th {
+  background: #343a40;
+  color: white;
+  border: none;
+}
+
+.btn-primary {
+  background: #667eea;
+  border: none;
+  box-shadow: 0 4px 6px rgba(50, 50, 93, 0.11);
+}
+
+.btn-primary:hover {
+  background: #5a67d8;
+}
+
+.btn-danger {
+  background: #f56565;
+  border: none;
+}
+
+.btn-warning {
+  background: #ed8936;
+  border: none;
+  color: white;
+}
+
+.modal-content {
+  border-radius: 15px;
+}
+
+.modal-header {
+  background: #667eea;
+  color: white;
+  border-radius: 15px 15px 0 0;
+}
+
+.modal-header .btn-close {
+  filter: brightness(0) invert(1);
+}
+
+.rating-clickable {
+  cursor: pointer;
+  padding: 5px;
+  border-radius: 5px;
+  transition: background 0.2s;
+}
+
+.rating-clickable:hover {
+  background: #f0f0f0;
+}
